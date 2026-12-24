@@ -1,25 +1,69 @@
-# Deskflow
 
-Projeto de estudo reimplementado a partir de `dashboard.rar (sidebar, pesquisa, painéis e atividades recentes)`. O código e a identidade visual foram recriados; não são uma cópia literal do material original.
+# DeskFlow — Help Desk Dashboard
+
+Dashboard responsivo para gerenciamento de chamados de suporte técnico, desenvolvido como projeto de estudo em desenvolvimento front-end.
+
+O projeto simula um ambiente de Help Desk, permitindo organizar chamados, acompanhar indicadores e consultar informações por meio de uma interface interativa.
 
 ## Funcionalidades
 
-CRUD de chamados, filtros, indicadores, histórico, CSV e restauração.
+- Cadastro, edição, consulta e exclusão de chamados (CRUD).
+- Pesquisa e filtros de chamados.
+- Painel de indicadores.
+- Histórico de atividades.
+- Exportação de dados em CSV.
+- Restauração dos dados.
+- Persistência de dados com LocalStorage.
+- Interface responsiva.
 
-## Executar
+## Tecnologias utilizadas
 
-Abra `index.html` no navegador ou use a extensão Live Server do VS Code. Também é possível executar `python -m http.server 8000` nesta pasta e abrir `http://localhost:8000`. Não há dependências nem etapa de build.
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- CSS Grid
+- Flexbox
+- LocalStorage
 
-## Estrutura
+## Estrutura do projeto
 
-- `index.html`: estrutura semântica.
-- `style.css`: layout responsivo, Grid, Flexbox e variáveis CSS.
-- `app.js`: manipulação do DOM, eventos e armazenamento local.
+    deskflow/
+    ├── index.html
+    ├── style.css
+    ├── app.js
+    └── README.md
+
+## Como executar
+
+Clone o repositório:
+
+    git clone https://github.com/lucasbarbosaluiz/deskflow.git
+
+Acesse a pasta do projeto:
+
+    cd deskflow
+
+Abra o arquivo `index.html` diretamente no navegador ou utilize a extensão Live Server do VS Code.
+
+O projeto não possui dependências externas nem necessita de uma etapa de build.
+
+## Objetivos de aprendizado
+
+- Manipulação do DOM.
+- Gerenciamento de eventos.
+- Implementação de operações CRUD.
+- Persistência de dados no navegador.
+- Desenvolvimento de interfaces responsivas.
+- Organização de código front-end.
 
 ## Limitações
 
-Projeto demonstrativo, sem servidor, autenticação, envio de e-mail ou banco de dados. Use apenas dados fictícios. O localStorage depende do navegador e da origem; pode ser apagado pelo usuário. Para publicação, prefira hospedar a pasta em GitHub Pages e revisar as funcionalidades e o código. Não há imagens de terceiros incluídas.
+Este é um projeto demonstrativo, sem back-end, autenticação ou banco de dados externo. Os dados são armazenados localmente no navegador.
+
+Utilize apenas dados fictícios.
 
 ## Créditos
 
-Inspiração estrutural: material de estudo Danki Code, indicado pelo usuário. Reimplementação com assistência de IA. Antes de apresentar como trabalho pessoal, estude, personalize e esteja preparado para explicar as decisões de código.
+Projeto de estudo baseado em material educacional da
+Danki Code, modernizado e reimplementado com apoio
+de ferramentas de inteligência artificial.
