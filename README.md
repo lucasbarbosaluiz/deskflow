@@ -5,6 +5,16 @@ Dashboard responsivo para gerenciamento de chamados de suporte técnico, desenvo
 
 O projeto simula um ambiente de Help Desk, permitindo organizar chamados, acompanhar indicadores e consultar informações por meio de uma interface interativa.
 
+
+## Demonstração online
+
+[Acessar o DeskFlow](https://lucasbarbosaluiz.github.io/deskflow/)
+
+## Preview
+
+![Dashboard do DeskFlow](assets/preview.png)
+
+
 ## Funcionalidades
 
 - Cadastro, edição, consulta e exclusão de chamados (CRUD).
